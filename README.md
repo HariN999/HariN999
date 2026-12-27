@@ -10,7 +10,7 @@ I build Python APIs for language processing and semantic search. I'm a Computer 
 
 ### Saaram — Telugu News Summarization and Speech
 
-Built a FastAPI app that summarizes Telugu news and reads it aloud. I evaluated five configurations on **1,302 XL-Sum Telugu samples**. Character n-gram TF-IDF improved ROUGE-2 by **26.6% relative to the word-level TF-IDF baseline**.
+Developed Saaram, a FastAPI application that summarizes Telugu news and reads it aloud, as the primary developer and first author of the associated research paper. I evaluated five configurations on **1,302 XL-Sum Telugu samples**. Character n-gram TF-IDF improved ROUGE-2 by **26.6% relative to the word-level TF-IDF baseline**.
 
 [Source code](https://github.com/HariN999/Saaram-telugu-summarizer) · [Live demo](https://saaram-nlp.vercel.app/)
 
@@ -20,15 +20,15 @@ Built a FastAPI pipeline that splits PDFs by section, retrieves relevant passage
 
 [Source code](https://github.com/HariN999/ResearchCompass) · [Live demo](https://research-compass-gray.vercel.app/)
 
-### Smart-FAQ — Semantic FAQ Search
+### IntelliFAQ — Self-Hosted Semantic FAQ Platform
 
-Built a FastAPI service that ranks FAQs by embedding similarity and uses a fallback when confidence is low. It stores FAQs in MongoDB and protects admin endpoints with JWT authentication.
+Developed and released IntelliFAQ v1.0.0, an MIT-licensed self-hosted semantic FAQ platform with local embeddings, project isolation, JWT-protected admin APIs, embeddable widgets, and Docker Compose distribution.
 
-[Source code](https://github.com/HariN999/Smart-FAQ)
+[Source code](https://github.com/HariN999/IntelliFAQ) · [v1.0.0 release](https://github.com/HariN999/IntelliFAQ/releases/tag/v1.0.0)
 
 ## Research and Recognition
 
-- Presented Saaram at the **7th Congress on Intelligent Systems (CIS 2026)** at NIT Warangal.
+- **First Author & Research Presenter — CIS 2026:** Presented Saaram research on resource-aware Telugu news summarization at the 7th Congress on Intelligent Systems, NIT Warangal. [Official conference program (Paper ID 1480)](https://www.scrs.in/conference/cis2026/page/cis_2026_program_schedule).
 - Received the **Best Project Award** at Malla Reddy University for the Telugu news summarization project.
 
 ## Technical Skills
